@@ -1,0 +1,38 @@
+# PyCharm
+.idea/
+
+# 数据文件
+data/
+
+# 预训练模型、本地模型权重
+pretrained/
+models/
+checkpoints/
+outputs/
+runs/
+
+# 权重文件
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# TensorBoard 日志
+*.tfevents.*
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
